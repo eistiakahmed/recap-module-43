@@ -1,0 +1,13 @@
+nav a { 
+  margin-right: 10px;
+  
+}
+
+nav{ 
+  margin-bottom: 10px;
+}
+
+nav a.active { 
+  border-bottom: 2px solid blue;
+
+}

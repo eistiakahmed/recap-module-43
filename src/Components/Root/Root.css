@@ -1,0 +1,20 @@
+.root-main{ 
+  display: flex;
+  gap: 20px;
+  background-color: aquamarine;
+  padding: 20px;
+  color: black;
+  border-radius: 20px;
+}
+
+
+.bg-color{ 
+  background-color: aliceblue;
+  color: black;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: left;
+
+}
+
+
